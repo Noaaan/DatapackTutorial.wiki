@@ -1,10 +1,10 @@
 # Creating a Forge
 You can currently make an alloy forge out of 5 materials: Bricks, Stone Bricks, Blackstone, Deepslate, and End Stone.  
-You can add more of these through data, which is explained in [WIP, INSERT PAGE HERE]  
+Alloy Forges are dynamically generated. You can add more of these through data, which is explained in [WIP, INSERT PAGE HERE]  
 
 The basic shape of a forge looks like this:  
-![](https://media.discordapp.net/attachments/857970721166065674/862722327074701322/deepslate_forge.png)  
-![](https://media.discordapp.net/attachments/857970721166065674/862722333566042142/transparent_deepslate_forge.png)  
+![](https://media.discordapp.net/attachments/857970721166065674/862723727602089994/deepslate_forge.png)  
+![](https://media.discordapp.net/attachments/857970721166065674/862723729506566214/transparent_deepslate_forge.png)  
 
 It has a 3x3 bottom, and is shaped like a chimney. You can put more blocks around it, even covering the top, but it **NEEDS TO BE HOLLOW**.  
 _The glass is there to show the basic shape, it is not part of any default forges._
@@ -20,5 +20,5 @@ Bricks and Stone Bricks, which are used for **Tier 1** Alloy Forge.
 Deepslate and Blackstone, which are used for **Tier 2** Alloy Forge.  
 Endstone, which is used for a **Tier 3** Alloy Forge.   
 
-The tiers are important for making recipes harder to make, or to make them more efficient. You can read more about it on [WIP, INSERT PAGE HERE]  
+The tiers are important for making recipes harder to make, or to make them more efficient. You can read more about recipes on the [WIP, INSERT PAGE HERE]  
 
