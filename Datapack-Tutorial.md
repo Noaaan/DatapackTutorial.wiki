@@ -76,10 +76,11 @@ We can verify this by running the command `/datapack list`. If done correctly it
 
 ![Running "/datapack list" was successful, and shows the datapack in the chat.](https://github.com/Noaaan/DatapackTutorial/blob/main/images/testpack.png)  
 
-Now we can add something to the pack which could be useful. Considering we are making an Alloy Forgery recipe later, we should probably add a tag which we can use in our recipes. I want to be able to smelt certain stone blocks into deepslate using a blast furnace.  
+Now we can add something to the pack which could be useful. Considering we are making an Alloy Forgery recipe later, we should probably add a tag which we can use in our recipes. I want to be able to smelt certain stone blocks into deepslate using an Alloy Forge.  
 
 **NOTE!** At this point you do not need to go back to the main menu when changing things, as you can run the `/reload` command to reload the datapack.   
 
+### Creating a tag
 We start by creating a new folder inside `data` which for the namespace. We will choose `based_tutorial` for this.  
 Then we create a `tags` folder. Since Minecraft separates block and item tags we will create an `items` folder.  
 
@@ -107,7 +108,8 @@ We can now test to see if this tag exists in the game. We will use `/reload` to 
 
 If done correctly we can now remove andesite, diorite, and granite from our inventory!
 
-![Running "/clear @s #based_tutorial:rocks_and_stones 10" removed exactly 10 granite, diorite, and andesite from the inventory. It was succesful!](https://github.com/Noaaan/DatapackTutorial/blob/main/images/testpack2.png)
+![Running "/clear @s #based_tutorial:rocks_and_stones 10" removed exactly 10 granite, diorite, and andesite from the inventory. It was successful!](https://github.com/Noaaan/DatapackTutorial/blob/main/images/testpack2.png)
 
- 
+### Creating a recipe  
+
 [WIP]
