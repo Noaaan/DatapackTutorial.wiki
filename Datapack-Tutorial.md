@@ -1,11 +1,12 @@
-Knowing how to create a datapack is essential when creating new Alloy Forge recipes. If you already know how to create a basic datapack you can start making recipes [WIP, INSERT LINK HERE].  
+Knowing how to create a datapack is essential when creating new Alloy Forge recipes. If you already know how to create a basic datapack you can [start making recipes.](https://github.com/LordDeatHunter/Alloy-Forgery/wiki/Adding-recipes-and-fuels)  
 # Creating a Datapack
 Creating a basic datapack is fairly simple. To start out you need a folder or a zip file that contains the datapack.  
-The main components for the datapack are:
+The main components for a datapack:
 * A `pack.mcmeta` file, which tells Minecraft what versions your datapack supports.
 * A data folder, which contains all the data of your pack.  
 
-These are found in any data pack, and you can look at any datapack for these. This tutorial will teach you how to format these.  
+These are required for any data pack. If you look at any example you will find these folders. 
+This tutorial will teach you how to format these.  
 
 At any point where JSON is used, using a JSON checker like [JSONLint](https://jsonlint.com/) is useful for catching bad formatting, especially comma errors.  
 
@@ -61,8 +62,11 @@ For this tutorial I will be using 7zip, and I will create a zip file of the fold
 To do this I open up 7zip, find the datapack I have created, and create a new zip file from it.  
 ![An image showing the 7zip GUI, and using the 7zip -> add to Testpack.zip](https://github.com/Noaaan/DatapackTutorial/blob/main/images/using_7zip.png?raw=true)
 
-Now we have a zip file which is our datapack! You can send this to your friends.  
-Installing the datapack with this zip is as simple as dragging it into the datapack screen, or placing it in the datapacks folder for the world you want to install it in.  
+**NOTE!** By zipping in this particular way you will have to extract the folder out of zip file in order to use the datapack.  
+If you instead create a zip file which *only* contains the data itself (`data` folder and `.mcmeta` file), you can import/install it directly.
+
+You can send this zip file to your friends, who can install it by extracting the folder into their datapacks folder for the world they want to install it in.  
+  
 
 # Example Datapack
 Now to try to create a datapack!  
@@ -149,7 +153,7 @@ All of these objects shape a smelting recipe. Here is what each object means:
 * `cookingtime` is how long it takes for the item to smelt.  
 
 The `type` is used in all recipes, but the other objects can vary depending on what you are making.   
-For more in-depth info [check out the Minecraft Wiki.](https://minecraft.fandom.com/wiki/Recipe).  
+For more in-depth info [check out the Minecraft Wiki.](https://minecraft.fandom.com/wiki/Recipe)  
 
 After running `/reload` again, and using `/recipe give @s *`, which gives us all the recipes, we can now see that the recipe appears in-game!  
 
