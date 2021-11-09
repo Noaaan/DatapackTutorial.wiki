@@ -32,7 +32,6 @@ For future versions of Minecraft this can change, and the best page to find the 
 *If you are struggling with creating the file, you can simply copy a mcmeta from ANY datapack. It's not stealing.* 
 
 
-
 ## The `data` folder
 The data folder frankly contains all your data files. When putting data inside you separate it using folders. The first folder you create is a `namespace`.  
 
@@ -53,7 +52,17 @@ An example is the fact that recipes will only be loaded under a `recipes` folder
 
 
 When putting files inside these main folders but you can create subfolders to sort it as you please.  
-Note that every file and folder inside the data folder **MUST BE LOWERCASE**.
+Note that every file and folder inside the data folder **MUST BE LOWERCASE**.  
+
+
+## Packing the datapack  
+Once you are done with creating your datapack it is likely you want to share it around. The simplest way to do this is to create a zip file out of it.  
+For this tutorial I will be using 7zip, and I will create a zip file of the folder.  
+To do this I open up 7zip, find the datapack I have created, and create a new zip file from it.  
+![An image showing the 7zip GUI, and using the 7zip -> add to Testpack.zip](https://github.com/Noaaan/DatapackTutorial/blob/main/images/using_7zip.png?raw=true)
+
+Now we have a zip file which is our datapack! You can send this to your friends.  
+Installing the datapack with this zip is as simple as dragging it into the datapack screen, or placing it in the datapacks folder for the world you want to install it in.  
 
 # Example Datapack
 Now to try to create a datapack!  
@@ -80,7 +89,7 @@ Now we can add something to the pack which could be useful. Considering we are m
 
 **NOTE!** At this point you do not need to go back to the main menu when changing things, as you can run the `/reload` command to reload the datapack.   
 
-### Creating a tag
+## Creating a tag
 We start by creating a new folder inside `data` which for the namespace. We will choose `based_tutorial` for this.  
 Then we create a `tags` folder. Since Minecraft separates block and item tags we will create an `items` folder.  
 
@@ -110,13 +119,13 @@ If done correctly we can now remove andesite, diorite, and granite, with the tag
 
 ![Running "/clear @s #based_tutorial:rocks_and_stones 10" removed exactly 10 granite, diorite, and andesite from the inventory. It was successful!](https://github.com/Noaaan/DatapackTutorial/blob/main/images/testpack2.png)
 
-### Creating a recipe  
+## Creating a recipe  
 
 We will now use the tag we made to make a recipe!  
 To start out we need to create a new folder under our namespace called `recipes`.  
 **NOTE!** Under this main folder you can put the recipe anywhere you want, since Minecraft's recipe manager loads everything in this folder recursively.  
 Here is an example of what the `recipe` folder from Mythic Metals looks like inside:   
-![An image showing multiple folders with different names, all containing recipes](https://github.com/Noaaan/DatapackTutorial/blob/main/images/testpack3.png?raw=true)   
+![An image showing multiple folders with different names, all containing recipes](https://github.com/Noaaan/DatapackTutorial/blob/main/images/recipe_folder_content_example.png?raw=true)   
 **NOTE!** The identifier of a recipe will include folders in the name. For Mythic Metals a recipe for an *Adamantite Sword* has the identifier `mythicmetals:swords/adamantite_sword`. Note the slash.
 
 For our pack we will simply create a new JSON file inside the recipe folder called `deepslate_from_stones.json`.  
