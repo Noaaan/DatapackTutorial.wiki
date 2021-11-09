@@ -86,7 +86,7 @@ Then we create a `tags` folder. Since Minecraft separates block and item tags we
 
 **NOTE!** Mixing blocks and items in an item tag is fine, but doing it in a block tag will fail.
 
-Inside it we create a new tag file called "rocks_and_stones". Tags has to be JSON files (Most files in datapacks are .json files).  
+Inside it we create a new tag file called "rocks_and_stones.json". Tags has to be JSON files (Most files in datapacks are .json files).  
 The structure of the file looks like this:
 ```JSON
 {
@@ -106,10 +106,44 @@ The `values` field is an array, and contains all the blocks or items you want in
 
 We can now test to see if this tag exists in the game. We will use `/reload` to reload the datapack, and then we will use the `/clear` command, which supports removing tags from your inventory!  
 
-If done correctly we can now remove andesite, diorite, and granite from our inventory!
+If done correctly we can now remove andesite, diorite, and granite, with the tag, from our inventory!
 
 ![Running "/clear @s #based_tutorial:rocks_and_stones 10" removed exactly 10 granite, diorite, and andesite from the inventory. It was successful!](https://github.com/Noaaan/DatapackTutorial/blob/main/images/testpack2.png)
 
 ### Creating a recipe  
 
-[WIP]
+We will now use the tag we made to make a recipe!  
+To start out we need to create a new folder under our namespace called `recipes`.  
+**NOTE!** Under this main folder you can put the recipe anywhere you want, since Minecraft's recipe manager loads everything in this folder recursively.  
+Here is an example of what the `recipe` folder from Mythic Metals looks like inside:   
+![An image showing multiple folders with different names, all containing recipes](https://github.com/Noaaan/DatapackTutorial/blob/main/images/testpack3.png?raw=true)   
+**NOTE!** The identifier of a recipe will include folders in the name. For Mythic Metals a recipe for an *Adamantite Sword* has the identifier `mythicmetals:swords/adamantite_sword`. Note the slash.
+
+For our pack we will simply create a new JSON file inside the recipe folder called `deepslate_from_stones.json`.  
+Inside it we write our new recipe. A regular smelting recipe looks something like this:
+```JSON
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "tag": "based_tutorial:rocks_and_stones"
+  },
+  "result": "minecraft:deepslate",
+  "experience": 0.2,
+  "cookingtime": 200
+}
+```
+All of these objects shape a smelting recipe. Here is what each object means:
+* `type` decides what is using your recipe, like smelting or shapeless crafting. You can find a list of vanilla recipe types [here.](https://minecraft.fandom.com/wiki/Recipe#List_of_recipe_types)
+* `ingredient` is an object that contains either an `item` or a `tag`, which is used in the recipe. The object inside contains the identifier of either the tag or the item, depending on what you picked.
+* `result` is the item output of the recipe. Note for vanilla this only accepts single items.
+* `experience` is the amount of experience dropped when completing a smelting recipe.
+* `cookingtime` is how long it takes for the item to smelt.  
+
+The `type` is used in all recipes, but the other objects can vary depending on what you are making.   
+For more in-depth info [check out the Minecraft Wiki.](https://minecraft.fandom.com/wiki/Recipe).  
+
+After running `/reload` again, and using `/recipe give @s *`, which gives us all the recipes, we can now see that the recipe appears in-game!  
+
+![An animated image that shows the recipe in a furnace using the recipe book.](https://github.com/Noaaan/DatapackTutorial/blob/main/images/smelting_recipe.gif?raw=true)
+
+
